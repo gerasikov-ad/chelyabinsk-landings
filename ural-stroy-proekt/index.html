@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="УралСтройПроект — дизайнерский ремонт квартир и домов под ключ в Челябинске с фиксацией цены и сроков в договоре. Гарантия 3 года." />
+  <title>УралСтройПроект — Дизайнерский ремонт квартир под ключ в Челябинске</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="УралСтройПроект — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square">
+            <path d="M3 21V8L12 3L21 8V21" />
+            <path d="M9 21V13H15V21" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">УралСтройПроект</span>
+          <span class="brand-city">Челябинск • с 2016 года</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#calculator" class="nav-link">Калькулятор</a>
+        <a href="#portfolio" class="nav-link">Портфолио</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+      </nav>
+
+      <div class="header-contacts">
+        <div class="phone-block">
+          <a href="tel:+73512174890" class="header-phone">+7 (351) 217-48-90</a>
+          <span class="work-hours">Ежедневно 09:00–21:00</span>
+        </div>
+        <button type="button" class="btn btn-outline-accent open-modal-btn" data-modal-subject="Заказ обратного звонка из шапки">
+          Заказать звонок
+        </button>
+      </div>
+
+      <button type="button" class="burger-btn" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+      <nav class="mobile-nav-links">
+        <a href="#services" class="mobile-link">Услуги и тарифы</a>
+        <a href="#calculator" class="mobile-link">Онлайн-калькулятор</a>
+        <a href="#portfolio" class="mobile-link">Портфолио работ</a>
+        <a href="#reviews" class="mobile-link">Отзывы клиентов</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <a href="tel:+73512174890" class="mobile-phone">+7 (351) 217-48-90</a>
+        <span class="mobile-address">г. Челябинск, ул. Труда, 156, оф. 408</span>
+        <button type="button" class="btn btn-primary btn-full open-modal-btn" data-modal-subject="Заказ звонка (мобильное меню)">
+          Заказать звонок
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            Работаем по договору в Челябинске и пригороде
+          </div>
+
+          <h1 class="hero-title">
+            Дизайнерский ремонт квартир под ключ с фиксацией цены и сроков в договоре
+          </h1>
+
+          <p class="hero-subtitle">
+            Бесплатный выезд замерщика и точная смета в день обращения. Гарантия 3 года на все инженерные и чистовые работы.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary btn-lg">
+              Рассчитать стоимость
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#portfolio" class="btn btn-secondary btn-lg">Смотреть портфолио</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>240+</strong>
+              <span>квартир сдано в ЖК «Ньютон», «Александровский», «Лесопарковый»</span>
+            </div>
+            <div class="metric-item">
+              <strong>0 ₽</strong>
+              <span>аванс за работы — оплата строго по факту приёмки этапов</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-showcase-card">
+            <div class="showcase-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+                alt="Современный интерьер гостиной после дизайнерского ремонта от УралСтройПроект"
+                class="showcase-img"
+              />
+              <div class="showcase-top-badge">Реализованный проект • 2026</div>
+              <div class="showcase-glass-caption">
+                <div class="caption-header">
+                  <span class="caption-complex">ЖК «Ньютон», пр. Героя России Родионова</span>
+                  <span class="caption-tag">Сдан на 4 дня раньше</span>
+                </div>
+                <div class="caption-specs">
+                  <div>
+                    <span>Площадь</span>
+                    <strong>86 м² (евро-3)</strong>
+                  </div>
+                  <div>
+                    <span>Срок работ</span>
+                    <strong>74 дня</strong>
+                  </div>
+                  <div>
+                    <span>Фиксация сметы</span>
+                    <strong>100% без доплат</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / FORMATS SECTION (#services) -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Форматы работы</span>
+            <h2 class="section-title">Прозрачные решения под задачу и бюджет</h2>
+          </div>
+          <p class="section-lead">
+            Берём на себя полный цикл: от приёмки ключей у застройщика, инженерной сантехники и электрики до комплектации чистовыми материалами со скидкой оптовых баз до 18%.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-tier">Базовый стандарт</div>
+            <h3>Косметический ремонт</h3>
+            <p>Быстрое обновление интерьера без переноса перегородок: выравнивание поверхностей, обои под покраску, кварцвинил, чистовая электрика и натяжные потолки.</p>
+            <ul class="service-list">
+              <li>Финишная подготовка стен и покраска</li>
+              <li>Укладка ламината или кварцвинила единым контуром</li>
+              <li>Монтаж освещения, розеток и дверей</li>
+            </ul>
+            <div class="service-footer">
+              <div>
+                <span class="price-from">от 9 500 ₽ / м²</span>
+                <span class="time-est">от 25 дней</span>
+              </div>
+              <button type="button" class="btn btn-text-accent select-tier-btn" data-tier="cosmetic">
+                В калькулятор →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card service-card-featured reveal">
+            <div class="featured-ribbon">Выбор 68% клиентов</div>
+            <div class="service-tier">Полный цикл</div>
+            <h3>Капитальный под ключ</h3>
+            <p>Основательный ремонт с нуля в новостройке в бетоне или с полным демонтажем во вторичке: геометрия стен под 90°, коллекторная сантехника и новый электрощит.</p>
+            <ul class="service-list">
+              <li>Штукатурка по маякам и полусухая стяжка пола</li>
+              <li>Коллекторная разводка Rehau и защита от протечек</li>
+              <li>Санузел под ключ с широкоформатным керамогранитом</li>
+            </ul>
+            <div class="service-footer">
+              <div>
+                <span class="price-from">от 15 900 ₽ / м²</span>
+                <span class="time-est">от 45 дней</span>
+              </div>
+              <button type="button" class="btn btn-text-accent select-tier-btn" data-tier="capital">
+                В калькулятор →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-tier">Премиум и авторский надзор</div>
+            <h3>Дизайнерский ремонт</h3>
+            <p>Безупречная реализация дизайн-проекта любой сложности: двери скрытого монтажа, теневые профили EuroKraab, микроцемент, трековый свет и умный дом.</p>
+            <ul class="service-list">
+              <li>Теневые плинтусы, парящие линии и сложный свет</li>
+              <li>Запилы керамогранита под 45° с эпоксидной затиркой</li>
+              <li>Полная комплектация мебелью и авторский контроль</li>
+            </ul>
+            <div class="service-footer">
+              <div>
+                <span class="price-from">от 22 500 ₽ / м²</span>
+                <span class="time-est">от 65 дней</span>
+              </div>
+              <button type="button" class="btn btn-text-accent select-tier-btn" data-tier="designer">
+                В калькулятор →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE ONLINE CALCULATOR (#calculator) -->
+    <section class="section calc-section" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Онлайн-смета за 30 секунд</span>
+            <h2 class="section-title">Рассчитайте точную стоимость ремонта вашей квартиры</h2>
+          </div>
+          <p class="section-lead">
+            Калькулятор учитывает актуальные расценки на работы в Челябинске в 2026 году. Итоговый расчёт ни к чему не обязывает.
+          </p>
+        </div>
+
+        <div class="calc-wrapper reveal">
+          <!-- Left Controls Panel -->
+          <div class="calc-controls">
+            <!-- Step 1: Area Slider -->
+            <div class="calc-block">
+              <div class="calc-block-header">
+                <label for="area-slider" class="calc-label">1. Площадь объекта по полу</label>
+                <div class="area-badge"><span id="area-value">65</span> м²</div>
+              </div>
+              <input
+                type="range"
+                id="area-slider"
+                class="range-slider"
+                min="20"
+                max="150"
+                step="1"
+                value="65"
+              />
+              <div class="range-marks">
+                <span>20 м²</span>
+                <div class="area-presets">
+                  <button type="button" class="preset-chip" data-area="40">40 м²</button>
+                  <button type="button" class="preset-chip active" data-area="65">65 м²</button>
+                  <button type="button" class="preset-chip" data-area="90">90 м²</button>
+                  <button type="button" class="preset-chip" data-area="125">125 м²</button>
+                </div>
+                <span>150 м²</span>
+              </div>
+            </div>
+
+            <!-- Step 2: Property Type -->
+            <div class="calc-block">
+              <span class="calc-label">2. Тип недвижимости</span>
+              <div class="radio-cards two-cols" role="radiogroup" aria-label="Тип жилья">
+                <label class="radio-card active">
+                  <input type="radio" name="housingType" value="newbuild" checked />
+                  <span class="radio-title">Новостройка</span>
+                  <span class="radio-desc">Черновая или предчистовая отделка White Box</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="housingType" value="secondary" />
+                  <span class="radio-title">Вторичное жильё</span>
+                  <span class="radio-desc">Включает бережный демонтаж и замену старых сетей</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3: Repair Class -->
+            <div class="calc-block">
+              <span class="calc-label">3. Класс ремонта</span>
+              <div class="radio-cards three-cols" role="radiogroup" aria-label="Класс ремонта">
+                <label class="radio-card">
+                  <input type="radio" name="repairClass" value="cosmetic" />
+                  <span class="radio-title">Косметический</span>
+                  <span class="radio-desc">9 500 ₽/м² • Свежий интерьер</span>
+                </label>
+                <label class="radio-card active">
+                  <input type="radio" name="repairClass" value="capital" checked />
+                  <span class="radio-title">Капитальный</span>
+                  <span class="radio-desc">15 900 ₽/м² • Под ключ с нуля</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="repairClass" value="designer" />
+                  <span class="radio-title">Дизайнерский</span>
+                  <span class="radio-desc">22 500 ₽/м² • Сложные узлы</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 4: Extra Options Checkboxes -->
+            <div class="calc-block">
+              <span class="calc-label">4. Дополнительные опции комфорта</span>
+              <div class="options-grid">
+                <label class="check-card checked">
+                  <input type="checkbox" id="opt-floor" value="warmFloor" checked />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-info">
+                    <strong>Тёплый пол с терморегуляторами</strong>
+                    <small>Прихожая, кухня и санузлы</small>
+                  </span>
+                </label>
+
+                <label class="check-card checked">
+                  <input type="checkbox" id="opt-ceiling" value="stretchCeiling" checked />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-info">
+                    <strong>Натяжные потолки (теневой профиль)</strong>
+                    <small>Матовое полотно + ниши под шторы</small>
+                  </span>
+                </label>
+
+                <label class="check-card">
+                  <input type="checkbox" id="opt-materials" value="materialsSupply" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-info">
+                    <strong>Закупка и доставка черновых материалов</strong>
+                    <small>Снабжение, подъём на этаж и отчёт по чекам</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Sticky Summary Card -->
+          <aside class="calc-summary-card">
+            <div class="summary-badge">Предварительный расчёт сметы</div>
+
+            <div class="summary-price-block">
+              <span class="summary-caption">Ориентировочная стоимость:</span>
+              <div class="summary-total" id="calc-total-price">1 142 000 ₽</div>
+            </div>
+
+            <div class="summary-meta-grid">
+              <div class="summary-meta-box">
+                <span>Срок выполнения</span>
+                <strong id="calc-total-days">56 дней</strong>
+              </div>
+              <div class="summary-meta-box">
+                <span>Гарантия по договору</span>
+                <strong>36 месяцев</strong>
+              </div>
+            </div>
+
+            <ul class="summary-breakdown" id="calc-breakdown">
+              <li><span>Базовые работы (65 м²):</span> <strong id="bd-base">1 033 500 ₽</strong></li>
+              <li><span>Выбранные опции:</span> <strong id="bd-options">108 500 ₽</strong></li>
+              <li><span>Выезд инженера и 3D-обмер:</span> <strong class="free-tag">0 ₽ (бесплатно)</strong></li>
+            </ul>
+
+            <form id="calc-lead-form" class="calc-form" novalidate>
+              <label for="calc-phone" class="form-label-light">
+                Закрепите расчёт и получите покомнатную смету в WhatsApp / Telegram или по звонку:
+              </label>
+              <input
+                type="tel"
+                id="calc-phone"
+                class="input-dark phone-mask"
+                placeholder="+7 (___) ___-__-__"
+                required
+              />
+              <span class="field-error" id="calc-phone-error">Введите корректный номер телефона (10 цифр после +7)</span>
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                Получить детальную смету
+              </button>
+              <p class="privacy-note">
+                Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Без спама и навязчивых звонков.
+              </p>
+            </form>
+
+            <div id="calc-success-msg" class="inline-success hidden">
+              <div class="success-check">✓</div>
+              <h4>Расчёт зафиксирован за вашим номером!</h4>
+              <p>Ведущий инженер-сметчик «УралСтройПроект» уже готовит детализацию и свяжется с вами в течение 10 минут.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PORTFOLIO ("НАШИ РАБОТЫ") WITH FILTERS + BEFORE/AFTER TOGGLE -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-head portfolio-head reveal">
+          <div>
+            <span class="section-kicker">Портфолио в Челябинске</span>
+            <h2 class="section-title">Наши работы: реальные объекты с точным бюджетом</h2>
+          </div>
+
+          <div class="portfolio-filters" role="tablist" aria-label="Фильтр объектов">
+            <button type="button" class="filter-tab active" data-filter="all">Все объекты</button>
+            <button type="button" class="filter-tab" data-filter="1room">1-комнатные</button>
+            <button type="button" class="filter-tab" data-filter="2room">2-комнатные</button>
+            <button type="button" class="filter-tab" data-filter="house">Дома</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Card 1: 1-room -->
+          <article class="project-card reveal" data-category="1room">
+            <div class="project-media" data-state="after">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                alt="После ремонта: светлая квартира-студия в ЖК Лесопарковый"
+                class="img-after"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80"
+                alt="До ремонта: черновая отделка в бетоне"
+                class="img-before"
+              />
+              <div class="ba-switcher" role="group" aria-label="Переключатель До и После">
+                <button type="button" class="ba-btn" data-view="before">До</button>
+                <button type="button" class="ba-btn active" data-view="after">После</button>
+              </div>
+              <span class="project-badge">1-комнатная • ЖК «Лесопарковый»</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Квартира в тёплом минимализме с выделенной спальней</h3>
+              <p class="project-desc">
+                Возвели звукоизолированные перегородки Knauf, смонтировали скрытые двери, теневой потолок и керамогранит 120×60 см в душевой строительного исполнения.
+              </p>
+              <div class="project-stats">
+                <div>
+                  <span>Площадь</span>
+                  <strong>46 м²</strong>
+                </div>
+                <div>
+                  <span>Срок</span>
+                  <strong>48 дней</strong>
+                </div>
+                <div>
+                  <span>Бюджет работ</span>
+                  <strong class="accent-text">890 000 ₽</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: 2-room -->
+          <article class="project-card reveal" data-category="2room">
+            <div class="project-media" data-state="after">
+              <img
+                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85"
+                alt="После ремонта: двухкомнатная квартира в ЖК Ньютон"
+                class="img-after"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=900&q=80"
+                alt="До ремонта: предчистовое состояние квартиры"
+                class="img-before"
+              />
+              <div class="ba-switcher" role="group" aria-label="Переключатель До и После">
+                <button type="button" class="ba-btn" data-view="before">До</button>
+                <button type="button" class="ba-btn active" data-view="after">После</button>
+              </div>
+              <span class="project-badge">2-комнатная • ЖК «Ньютон»</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Семейная евро-трёшка с кухней-гостиной и мастер-санузлом</h3>
+              <p class="project-desc">
+                Полный дизайнерский цикл: коллекторный узел с системой «Нептун», инженерная доска ёлочкой, магнитные трековые светильники и приточная вентиляция.
+              </p>
+              <div class="project-stats">
+                <div>
+                  <span>Площадь</span>
+                  <strong>74 м²</strong>
+                </div>
+                <div>
+                  <span>Срок</span>
+                  <strong>68 дней</strong>
+                </div>
+                <div>
+                  <span>Бюджет работ</span>
+                  <strong class="accent-text">1 580 000 ₽</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: House -->
+          <article class="project-card reveal" data-category="house">
+            <div class="project-media" data-state="after">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+                alt="После ремонта: загородный коттедж в посёлке Белый Хутор"
+                class="img-after"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80"
+                alt="До ремонта: черновой контур загородного дома"
+                class="img-before"
+              />
+              <div class="ba-switcher" role="group" aria-label="Переключатель До и После">
+                <button type="button" class="ba-btn" data-view="before">До</button>
+                <button type="button" class="ba-btn active" data-view="after">После</button>
+              </div>
+              <span class="project-badge">Загородный дом • «Белый Хутор»</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Двухэтажный дом с панорамным остеклением и каминной зоной</h3>
+              <p class="project-desc">
+                Водяной тёплый пол по всему первому этажу, облицовка лестницы широкоформатным камнем с подсветкой ступеней, два санузла и прачечная под ключ.
+              </p>
+              <div class="project-stats">
+                <div>
+                  <span>Площадь</span>
+                  <strong>138 м²</strong>
+                </div>
+                <div>
+                  <span>Срок</span>
+                  <strong>105 дней</strong>
+                </div>
+                <div>
+                  <span>Бюджет работ</span>
+                  <strong class="accent-text">2 790 000 ₽</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-cta-banner reveal">
+          <div>
+            <h3>Хотите увидеть качество наших работ вживую до подписания договора?</h3>
+            <p>Проведём экскурсию на 2–3 действующих объекта в Челябинске на разных стадиях — от черновой инженерии до чистовой сдачи.</p>
+          </div>
+          <button type="button" class="btn btn-primary open-modal-btn" data-modal-subject="Запись на экскурсию по объектам">
+            Записаться на просмотр объекта
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW WE WORK ("КАК МЫ РАБОТАЕМ" — 4 STEPS) -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Регламент без стресса</span>
+            <h2 class="section-title">Как мы работаем: 4 прозрачных шага до новоселья</h2>
+          </div>
+          <p class="section-lead">
+            Вам не придётся ездить по строительным рынкам и контролировать мастеров — каждые 3 дня прораб присылает фото- и видеоотчёт в личный чат проекта.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                  <line x1="12" y1="22.08" x2="12" y2="12"/>
+                </svg>
+              </div>
+              <span class="step-num">Шаг 01</span>
+            </div>
+            <h3>Бесплатный замер</h3>
+            <p>Инженер приезжает в удобное время с лазерным нивелиром, проверяет геометрию стен, вентиляцию и фиксирует все ваши пожелания.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <span class="step-num">Шаг 02</span>
+            </div>
+            <h3>Договор и точная смета</h3>
+            <p>В день замера передаём открытую покомнатную смету. Фиксируем финальную сумму и календарный план в договоре — без скрытых допработ.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="5" width="20" height="14" rx="2"/>
+                  <line x1="2" y1="10" x2="22" y2="10"/>
+                </svg>
+              </div>
+              <span class="step-num">Шаг 03</span>
+            </div>
+            <h3>Поэтапная оплата</h3>
+            <p>Работы разбиты на 4 понятных этапа. Вы проверяете качество с инженером технадзора и оплачиваете только фактически выполненный объём.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </div>
+              <span class="step-num">Шаг 04</span>
+            </div>
+            <h3>Сдача с клинингом</h3>
+            <p>Вывозим строительный мусор, проводим профессиональный клининг всей квартиры, вручаем ключи и гарантийный сертификат на 3 года.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS SECTION (#reviews for Header Menu anchor) -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">Репутация в деле</span>
+            <h2 class="section-title">Что говорят владельцы квартир после переезда</h2>
+          </div>
+          <div class="rating-pill">
+            <strong>4.9 / 5.0</strong>
+            <span>средняя оценка на 2ГИС и Яндекс Картах (94 отзыва)</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p class="review-text">
+              «Делали капитальный ремонт двухкомнатной квартиры 68 м² в ЖК „Александровский“. Самое ценное — смета за 2 месяца не выросла ни на копейку, хотя мы сами переживали из-за цен на материалы. Отдельный респект прорабу Денису за идеальную плитку в ванной».
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">АК</div>
+              <div>
+                <strong>Андрей и Ксения Мельниковы</strong>
+                <span>Договор №214-ЧЛ • 68 м², сдан в срок</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p class="review-text">
+              «Живу в Екатеринбурге, покупала инвестиционную квартиру в „Манхэттене“. Весь ремонт прошёл удалённо: сметчик помог принять квартиру у застройщика, снабжение закупило всю чистовую отделку, а я приняла уже идеально отмытую квартиру!»
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">ЕВ</div>
+              <div>
+                <strong>Екатерина Власова</strong>
+                <span>Договор №239-ЧЛ • 52 м², дизайнерский ремонт</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p class="review-text">
+              «До этого обжигались на частных бригадах, поэтому в „УралСтройПроект“ пришли за договором и технадзором. Электрика собрана как на выставке — всё подписано, коллектор аккуратный, клининг после ремонта сэкономил нам целые выходные».
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">МР</div>
+              <div>
+                <strong>Михаил Романов</strong>
+                <span>Договор №251-ЧЛ • 94 м², ЖК «Ньютон»</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square">
+              <path d="M3 21V8L12 3L21 8V21" />
+              <path d="M9 21V13H15V21" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">УралСтройПроект</span>
+            <span class="brand-city">Ремонт квартир под ключ в Челябинске</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Инженерный подход к частному ремонту. Собственный штат узкопрофильных мастеров, трёхуровневый технадзор и официальная гарантия 3 года.
+        </p>
+      </div>
+
+      <div class="footer-nav-col">
+        <h4>Навигация</h4>
+        <a href="#services">Услуги и расценки</a>
+        <a href="#calculator">Калькулятор сметы</a>
+        <a href="#portfolio">Выполненные работы</a>
+        <a href="#process">Этапы ремонта</a>
+        <a href="#reviews">Отзывы клиентов</a>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4>Офис в Челябинске</h4>
+        <a href="tel:+73512174890" class="footer-phone">+7 (351) 217-48-90</a>
+        <p>г. Челябинск, ул. Труда, 156, БЦ «Западный Луч», оф. 408</p>
+        <p>Пн–Вс: с 09:00 до 21:00 (выезд сметчика бесплатно)</p>
+        <button type="button" class="btn btn-primary open-modal-btn" data-modal-subject="Вызов замерщика (из подвала сайта)">
+          Вызвать замерщика бесплатно
+        </button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2016–2026 ООО «УралСтройПроект». ИНН 7453098412 • ОГРН 1167456082190</span>
+      <span>Все цены на сайте носят информационный характер и фиксируются в договоре после замера.</span>
+    </div>
+  </footer>
+
+  <!-- 6. CALLBACK MODAL WINDOW -->
+  <div class="modal-backdrop" id="callback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Закрыть окно">✕</button>
+
+      <div id="modal-form-view">
+        <span class="section-kicker">Обратная связь за 10 минут</span>
+        <h3 id="modal-title" class="modal-heading">Закажите бесплатную консультацию инженера</h3>
+        <p class="modal-subtitle" id="modal-subtitle">
+          Ответим на вопросы по срокам и технологиям, сориентируем по бюджету или согласуем удобное время бесплатного замера в Челябинске.
+        </p>
+
+        <form id="callback-form" class="modal-form" novalidate>
+          <input type="hidden" id="modal-subject-input" value="Заказ обратного звонка" />
+
+          <div class="form-field">
+            <label for="modal-name">Как к вам обращаться</label>
+            <input type="text" id="modal-name" placeholder="Например, Александр" autocomplete="name" />
+          </div>
+
+          <div class="form-field">
+            <label for="modal-phone">Ваш номер телефона *</label>
+            <input
+              type="tel"
+              id="modal-phone"
+              class="phone-mask"
+              placeholder="+7 (___) ___-__-__"
+              autocomplete="tel"
+              required
+            />
+            <span class="field-error" id="modal-phone-error">Пожалуйста, введите полный номер телефона</span>
+          </div>
+
+          <div class="form-field">
+            <label for="modal-time">Когда удобнее принять звонок</label>
+            <select id="modal-time">
+              <option value="В ближайшее время (в течение 10 минут)">В ближайшее время (в течение 10 минут)</option>
+              <option value="Сегодня после 18:00">Сегодня после 18:00</option>
+              <option value="Завтра в первой половине дня">Завтра в первой половине дня</option>
+              <option value="Написать в WhatsApp / Telegram">Лучше написать в мессенджер</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            Жду звонка инженера
+          </button>
+
+          <p class="modal-legal">
+            Отправляя форму, вы соглашаетесь с политикой конфиденциальности ООО «УралСтройПроект».
+          </p>
+        </form>
+      </div>
+
+      <!-- Beautiful Success Notification View -->
+      <div id="modal-success-view" class="modal-success hidden">
+        <div class="modal-success-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <h3>Спасибо! Заявка принята в работу</h3>
+        <p id="modal-success-details">
+          Мы получили ваш запрос и уже передали его дежурному инженеру-сметчику. Перезвоним вам в течение 10 минут с номера <strong>+7 (351) 217-48-90</strong>.
+        </p>
+        <button type="button" class="btn btn-secondary btn-full" id="modal-done-btn">Отлично, вернуться на сайт</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
